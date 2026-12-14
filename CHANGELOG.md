@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.0.8] - Unreleased
+
+### Changed
+
+- Removed personal contact details from the package metadata.
+
 ## [0.0.7] - 2026-06-10
 
 ### Added
